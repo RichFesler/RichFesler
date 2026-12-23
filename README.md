@@ -5,35 +5,50 @@
 I've been building computers since the 1970s, starting with an
 Intel 8008, an 8-bit switch array, and indicator lights.
 
-My interests span embedded systems, hardware/software integration,
-distributed architectures, robotics, wireless communications,
-real-time control, and edge intelligence.
+My engineering background spans more than four decades across
+electronics, computing, enterprise infrastructure, scientific
+instrumentation, and experimental technology.
 
-## Current Focus
+## Technical Disciplines
 
-- Embedded systems and firmware engineering
+- Systems architecture and integration
+- Systems administration and enterprise infrastructure
+- Network engineering and cybersecurity
+- Embedded hardware and firmware engineering
+- Microprocessor and digital electronics design
+- Laser systems and optical technologies
+- Precision measurement and scientific instrumentation
+- Robotics, automation, and real-time control
+- Radio communications and sensor networks
+- Distributed computing and edge intelligence
+- Digital forensics and surveillance systems
+
+## Current Research & Development
+
 - Hardware emulation and simulation
-- Distributed computing and automation
-- Sensor integration and wireless communications
-- Edge computing and local AI
-- System reliability and security
+- Embedded systems and IoT architectures
+- Local AI and machine vision
+- Distributed automation and telemetry
+- System reliability and operational resilience
 
 ## Development Environment
 
-ESP32 · Raspberry Pi · Linux · C/C++ · Python · Node-RED · MQTT
+Linux · ESP32 · Raspberry Pi · C/C++ · Python · JavaScript ·
+Node-RED · MQTT · Unity
 
 ## Experimental Technology
 
-Beyond conventional engineering, I explore electronic synthesis,
-generative music, procedural 3D environments, and real-time
-audiovisual systems.
+Electronic synthesis, generative music, computational art,
+procedural 3D environments, kinetic sculpture, robotics,
+and interactive audiovisual systems.
 
 I favor first-principles engineering, open architectures,
 modular design, and independently controllable systems.
 
-GitHub is where I share engineering experiments, development
-tools, and open-source contributions.
+GitHub is where I share engineering experiments, research,
+development tools, and open-source projects.
 
 ---
 
-*Engineer by discipline. Artist by instinct. Inventor by nature.*
+*Engineer by discipline. Artist by instinct.
+Inventor by nature. Entrepreneur by experience.*
